@@ -6,11 +6,16 @@ Dit is de accesibility score van de bol.com website:
 1. Buttons do not have an accessible name
 When a button doesn't have an accessible name, screen readers announce it as "button", making it unusable for users who rely on screen readers.
 
+<img width="370" alt="Schermafbeelding 2023-10-20 om 10 13 48" src="https://github.com/Shannafdnd/all-human-wcag-audit/assets/144009693/b6cdde3f-e82b-4540-ab68-deea06527b12">
+
 2. Links do not have a discernible name
 Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users.
 
 3. Background and foreground colors do not have a sufficient contrast ratio.
 Low-contrast text is difficult or impossible for many users to read.
+
+<img width="370" alt="Schermafbeelding 2023-10-20 om 10 14 01" src="https://github.com/Shannafdnd/all-human-wcag-audit/assets/144009693/67344ef6-561d-4121-82b0-1fbd17cf8113">
+
 
 4. Lists do not contain only <li> elements and script supporting elements (<script> and <template>).
 Screen readers have a specific way of announcing lists. Ensuring proper list structure aids screen reader output.
